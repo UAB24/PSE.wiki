@@ -21,7 +21,8 @@ Dacă se clonează (ar trebui să apară mesaj de confirmare), intrați în fold
 * executați din nou `symfony check:requirements` să vedem că sistemul e pregătit (instalați pachete dacă mai lipsesc)
 când e totul ok, rulați `symfony server:start` și apoi copiați în browser adresa indicată (ar trebui să deschidă o pagină cu Symfony)
 
-**Adăugare remote personal **
+**Adăugare remote personal**
+
 Dacă ai clonat din repository principal, vei avea acel URL ca un remote (o conexiune a git). Verifică folosind `git remote -v`
 Trebuie adăugat și repository personal (cel făcut cu fork):
 `git remote add nume URL `
